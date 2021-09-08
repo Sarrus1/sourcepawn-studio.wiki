@@ -19,6 +19,8 @@ A working example would be `C:\Users\Sarrus\Dev\sourcemod\scripting\include`
 
 ## AuthorName
 
+This is the plugin's author's name. When set, it will be inserted automatically when you generate a new project.
+
 ### Source
 
 ```json
@@ -28,15 +30,35 @@ A working example would be `C:\Users\Sarrus\Dev\sourcemod\scripting\include`
 }
 ```
 
+## GithubName
+
+This is the plugin's author's GitHub username. When set, it will be inserted automatically in the Readme of your project.
+
+### Source
+
+```json
+"sourcepawn.GithubName": {
+    "type": "string",
+    "description": "The GitHub username of the plugin's author (you)."
+}
+```
+
+## SpcompPath
+
+This is the plugin's author's GitHub username. When set, it will be inserted automatically in the Readme of your project.
+
+### Source
+
+```json
+"sourcepawn.SpcompPath": {
+   "type": "string",
+   "description": "The location of the SourceMod compiler"
+}
+```
+
 "properties": {
-        "sourcepawn.GithubName": {
-          "type": "string",
-          "description": "The GitHub username of the plugin's author (you)."
-        },
-        "sourcepawn.SpcompPath": {
-          "type": "string",
-          "description": "The location of the SourceMod compiler"
-        },
+
+
         "sourcepawn.MainPath": {
           "type": "string",
           "description": "The location of the main.sp file for projects with sub-scripting files, which allows the linter and the compiler to work correctly. You should use this setting per workspace."
