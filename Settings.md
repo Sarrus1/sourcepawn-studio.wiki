@@ -1,6 +1,6 @@
 # Extension's settings
 
-## SourcemodHome
+## Sourcemod Home
 
 This is the path to the SourceMod include's folder. It should be set properly for the extension to work correctly.
 
@@ -17,7 +17,7 @@ A working example would be `C:\Users\Sarrus\Dev\sourcemod\scripting\include`
 }
 ```
 
-## SpcompPath
+## SPComp Path
 
 This is the path to spcomp.exe. This is required for the extension to work properly.
 
@@ -34,7 +34,7 @@ A working example would be `C:\Users\Sarrus\Dev\sourcemod\scripting\spcomp.exe`
 }
 ```
 
-## MainPath
+## Main Path
 
 This settings points to the entry-point for the compiler to your plugin. It is required if you are working on a project that has multiple .sp files.
 
@@ -49,7 +49,7 @@ To configure this properly, it is recommended that you right click on your main 
 }
 ```
 
-## AuthorName
+## Author's Name
 
 This is the plugin's author's name. When set, it will be inserted automatically when you generate a new project.
 
@@ -62,7 +62,7 @@ This is the plugin's author's name. When set, it will be inserted automatically 
 }
 ```
 
-## GithubName
+## Github Name
 
 This is the plugin's author's GitHub username. When set, it will be inserted automatically in the Readme of your project.
 
@@ -75,7 +75,7 @@ This is the plugin's author's GitHub username. When set, it will be inserted aut
 }
 ```
 
-## MainPathCompilation
+## Main Path Compilation
 
 This setting controls whether the extension will always try to compile the MainPath file or the current active file in the text editor.
 
@@ -92,7 +92,7 @@ This setting controls whether the extension will always try to compile the MainP
 }
 ```
 
-## showCompileIconInEditorTitleMenu
+## Show Compile Icon In Editor Title Menu
 
 This setting hides or shows the green ▶️ icon in the editor's menu.
 
@@ -109,7 +109,7 @@ This setting hides or shows the green ▶️ icon in the editor's menu.
 }
 ```
 
-## UploadOptions
+## Upload Options
 
 This setting contains the parameters for the upload feature of the extension. You can find the full documentation of those options [here](https://www.npmjs.com/package/ftp-deploy#usage).
 
@@ -149,7 +149,7 @@ This setting contains the parameters for the upload feature of the extension. Yo
 	}
 ```
 
-## uploadAfterSuccessfulCompile
+## Upload After Successful Compile
 
 This setting controls whether the command **SM Upload to Server** should be run once the plugin has been successfuly compiled.
 
@@ -166,7 +166,7 @@ This setting controls whether the command **SM Upload to Server** should be run 
 }
 ```
 
-## SourceServerOptions
+## Source Server Options
 
 This setting contains the parameters for the rcon feature of the extension. You can find the full documentation of those options [here](https://www.npmjs.com/package/rcon-srcds#options).
 
@@ -191,7 +191,7 @@ This setting contains the parameters for the rcon feature of the extension. You 
 }
 ```
 
-## refreshAfterSuccessfulUpload
+## Refresh After Successful Upload
 
 This setting controls whether the command `sm plugins refresh` should be run on the remote server once an FTP/SFTP upload has been successfully executed.
 
@@ -208,7 +208,7 @@ This setting controls whether the command `sm plugins refresh` should be run on 
 }
 ```
 
-## enableLinter
+## Enable Linter
 
 This setting controls whether the to enable the linter or not.
 
@@ -225,7 +225,7 @@ This setting controls whether the to enable the linter or not.
 }
 ```
 
-## optionalIncludeDirsPaths
+## Optional Include Directories Paths
 
 This setting adds a list of include directories to the extension.
 
@@ -251,7 +251,7 @@ A working example would be:
 }
 ```
 
-## compilerOptions
+## Compiler's Options
 
 This setting controls the SourcePawn's compiler options. You can find a list of those options [here](https://wiki.alliedmods.net/Spcomp_switches).
 
@@ -280,7 +280,7 @@ A working example would be:
 }
 ```
 
-## linterCompilerOptions
+## Linter Compiler's Options
 
 This setting controls the SourcePawn's compiler options for the linter. You can find a list of those options [here](https://wiki.alliedmods.net/Spcomp_switches).
 
@@ -306,7 +306,7 @@ A working example would be:
 }
 ```
 
-## outputDirectoryPath
+## Output Directory's Path
 
 This settings is the path to the desired output directory of the compiled plugin. If blank, the compiled plugin will be outputed in a `compiled` folder at the same level of the parent directory of the entry-point of the plugin.
 
@@ -322,7 +322,7 @@ This settings is the path to the desired output directory of the compiled plugin
 }
 ```
 
-## formatterSettings
+## Formatter's Settings
 
 This setting controls the behaviour of the formatter. The formatter used by the extension is Clang Format, so you can use any settings you wish that is supported by Clang Format. You can test those settings [here](https://zed0.co.uk/clang-format-configurator/).
 
