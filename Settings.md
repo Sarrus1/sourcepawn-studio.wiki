@@ -112,7 +112,12 @@ This setting hides or shows the green ▶️ icon in the editor's menu.
 ## Upload Options
 
 This setting contains the parameters for the upload feature of the extension. You can find the full documentation of those options [here](https://www.npmjs.com/package/ftp-deploy#usage).
+Regarding the path patterns (`include` and `exclude`), they are an array of glob patterns relative to your workspace. See [here](https://docs.github.com/en/actions/learn-github-actions/workflow-syntax-for-github-actions#patterns-to-match-file-paths) for an example of how they work.
+The include array will compute all paths matching the glob patterns given and include them in the upload.
+The exclude array will do the same but exclude the matching paths.
 
+`deleteRemote` will delete **ALL** existing files at destination before uploading, if true.
+`forcePasv` toggles forced Passive mode (EPSV command is not sent). When true, it's a blank run, the files won't actually be transferred.
 **IMPORTANT**
 
 - Make sure to not leave your password in plain text for long.
