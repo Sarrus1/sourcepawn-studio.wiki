@@ -118,6 +118,8 @@ The exclude array will do the same but exclude the matching paths.
 
 - `deleteRemote` will delete **ALL** existing files at destination before uploading, if true.
 - `forcePasv` toggles forced Passive mode (EPSV command is not sent). When true, it's a blank run, the files won't actually be transferred.
+
+
 **IMPORTANT**
 
 - Make sure to not leave your password in plain text for long.
