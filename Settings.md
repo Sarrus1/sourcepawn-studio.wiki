@@ -8,13 +8,10 @@ It can be automatically completed for you when you start the extension for the f
 
 A working example would be `C:\Users\Sarrus\Dev\sourcemod\scripting\include`
 
-### Source
+### Default
 
 ```json
-"sourcepawn.SourcemodHome": {
-	"type": "string",
-	"description": "The location of the SourceMod API include files found in addons/sourcemod/scripting/include"
-}
+"sourcepawn.SourcemodHome": ""
 ```
 
 ## SPComp Path
@@ -25,13 +22,10 @@ It can be automatically completed for you when you start the extension for the f
 
 A working example would be `C:\Users\Sarrus\Dev\sourcemod\scripting\spcomp.exe`
 
-### Source
+### Default
 
 ```json
-"sourcepawn.SpcompPath": {
-	"type": "string",
-	"description": "The location of the SourceMod compiler"
-}
+"sourcepawn.SpcompPath": ""
 ```
 
 ## Main Path
@@ -40,39 +34,30 @@ This settings points to the entry-point for the compiler to your plugin. It is r
 
 To configure this properly, it is recommended that you right click on your main file, and click on `SM Set Current File as Main`.
 
-### Source
+### Default
 
 ```json
-"sourcepawn.MainPath": {
-	"type": "string",
-	"description": "The location of the main.sp file for projects with sub-scripting files, which allows the linter and the compiler to work correctly. You should use this setting per workspace."
-}
+"sourcepawn.MainPath": ""
 ```
 
 ## Author's Name
 
 This is the plugin's author's name. When set, it will be inserted automatically when you generate a new project.
 
-### Source
+### Default
 
 ```json
-"sourcepawn.AuthorName": {
-	"type": "string",
-	"description": "The name of the plugin's author (you)."
-}
+"sourcepawn.AuthorName": ""
 ```
 
 ## Github Name
 
 This is the plugin's author's GitHub username. When set, it will be inserted automatically in the Readme of your project.
 
-### Source
+### Default
 
 ```json
-"sourcepawn.GithubName": {
-  "type": "string",
-  "description": "The GitHub username of the plugin's author (you)."
-}
+"sourcepawn.GithubName": ""
 ```
 
 ## Main Path Compilation
@@ -82,14 +67,10 @@ This setting controls whether the extension will always try to compile the MainP
 - When set to true, the main.sp file will be compiled if it exists, otherwise the current active file will be compiled.
 - When set to false, the current active file will always be compiled.
 
-### Source
+### Default
 
 ```json
-"sourcepawn.MainPathCompilation": {
-	"type": "boolean",
-	"default": true,
-	"description": "Whether the compile button always compiles the MainPath file (true) or the currently opened file (false)."
-}
+"sourcepawn.MainPathCompilation": true
 ```
 
 ## Show Compile Icon In Editor Title Menu
@@ -99,14 +80,10 @@ This setting hides or shows the green ▶️ icon in the editor's menu.
 - When set to true, the icon will appear.
 - When set to false, it won't.
 
-### Source
+### Default
 
 ```json
-"sourcepawn.showCompileIconInEditorTitleMenu": {
-	"type": "boolean",
-	"default": true,
-	"description": "Whether to show the 'Compile Code' icon in editor title menu."
-}
+"sourcepawn.showCompileIconInEditorTitleMenu": true
 ```
 
 ## Upload Options
@@ -125,12 +102,10 @@ The exclude array will do the same but exclude the matching paths.
 - Make sure to not leave your password in plain text for long.
 - If you are using workspace settings (which you should for this), add `.vscode/settings.json` to your `.gitignore` or your password might be made public!
 
-### Source
+### Default
 
 ```json
 "sourcepawn.UploadOptions": {
-	"type": "object",
-	"default": {
 		"user": "",
 		"password": "",
 		"host": "",
@@ -151,8 +126,6 @@ The exclude array will do the same but exclude the matching paths.
 		"deleteRemote": false,
 		"forcePasv": true,
 		"sftp": false
-	},
-	"description": "Upload options for the FTP/SFTP client."
 	}
 ```
 
@@ -163,14 +136,10 @@ This setting controls whether the command **SM Upload to Server** should be run 
 - When set to true, **SM Upload to Server** will be run automatically.
 - When set to false, it won't.
 
-### Source
+### Default
 
 ```json
-"sourcepawn.uploadAfterSuccessfulCompile": {
-	"type": "boolean",
-	"default": false,
-	"description": "Should the upload command be executed on a successful compile."
-}
+"sourcepawn.uploadAfterSuccessfulCompile": false
 ```
 
 ## Source Server Options
@@ -182,19 +151,15 @@ This setting contains the parameters for the rcon feature of the extension. You 
 - Make sure to not leave your password in plain text for long.
 - If you are using workspace settings (which you should for this), add `.vscode/settings.json` to your `.gitignore` or your password might be made public!
 
-### Source
+### Default
 
 ```json
 "sourcepawn.SourceServerOptions": {
-	"type": "object",
-	"default": {
 		"host": "",
 		"port": 27015,
 		"encoding": "ascii",
 		"timeout": 1000,
 		"password": ""
-	},
-	"description": "Options for the Source server to refresh the plugins on."
 }
 ```
 
@@ -205,14 +170,10 @@ This setting controls whether the command `sm plugins refresh` should be run on 
 - When set to true, `sm plugins refresh` will be run automatically.
 - When set to false, it won't.
 
-### Source
+### Default
 
 ```json
-"sourcepawn.refreshAfterSuccessfulUpload": {
-	"type": "boolean",
-	"default": false,
-	"description": "Should the plugins list on the server be refreshed with `sm plugins refresh` when the upload command executed successfully."
-}
+"sourcepawn.refreshAfterSuccessfulUpload": false
 ```
 
 ## Enable Linter
@@ -225,11 +186,7 @@ This setting controls whether the to enable the linter or not.
 ### Source
 
 ```json
-"sourcepawn.enableLinter": {
-	"type": "boolean",
-	"default": true,
-	"description": "Toggle the linter on or off."
-}
+"sourcepawn.enableLinter": true
 ```
 
 ## Optional Include Directories Paths
@@ -248,14 +205,10 @@ A working example would be:
 ]
 ```
 
-### Source
+### Default
 
 ```json
-"sourcepawn.optionalIncludeDirsPaths": {
-	"type": "array",
-	"default": [],
-	"description": "Optional additional include folders paths for the compiler and the linter. Use this if you know what you are doing. Leave blank to disable."
-}
+"sourcepawn.optionalIncludeDirsPaths": []
 ```
 
 ## Compiler's Options
@@ -274,17 +227,13 @@ A working example would be:
 	],
 ```
 
-### Source
+### Default
 
 ```json
-"sourcepawn.compilerOptions": {
-	"type": "array",
-	"default": [
+"sourcepawn.compilerOptions": [
 	"-O2",
 	"-v2"
 	],
-	"description": "SourcePawn compiler options. Don't add paths here."
-}
 ```
 
 ## Linter Compiler's Options
@@ -303,14 +252,10 @@ A working example would be:
 	],
 ```
 
-### Source
+### Default
 
 ```json
-"sourcepawn.linterCompilerOptions": {
-	"type": "array",
-	"default": [],
-	"description": "SourcePawn linter compiler options. Don't add paths here."
-}
+"sourcepawn.linterCompilerOptions": []
 ```
 
 ## Output Directory's Path
@@ -322,11 +267,7 @@ This settings is the path to the desired output directory of the compiled plugin
 ### Source
 
 ```json
-"sourcepawn.outputDirectoryPath": {
-	"type": "string",
-	"default": "",
-	"description": "The path to the output directory for the compiled .smx file. Ends with a `/`."
-}
+"sourcepawn.outputDirectoryPath": ""
 ```
 
 ## Formatter's Settings
@@ -340,9 +281,7 @@ Keep in mind that Clang Format is not made for the SourcePawn syntax but for C a
 ### Source
 
 ```json
-"sourcepawn.formatterSettings": {
-	"type": "array",
-	"default": [
+"sourcepawn.formatterSettings": [
 		"AlignOperands: 'true'",
 		"AlignTrailingComments: 'true'",
 		"AllowAllArgumentsOnNextLine: 'false'",
@@ -369,9 +308,7 @@ Keep in mind that Clang Format is not made for the SourcePawn syntax but for C a
 		"SpaceInEmptyParentheses: 'false'",
 		"TabWidth: '2'",
 		"UseTab: '${UseTab}'"
-	],
-	"description": "Settings for the formatter. Any setting supported by Clang Format can be used here."
-}
+	]
 ```
 
 ## trace.server
@@ -381,14 +318,5 @@ Toggle on or off the debugging messages of the extension.
 ### Source
 
 ```json
-"sourcepawn.trace.server": {
-	"type": "string",
-	"enum": [
-		"off",
-		"messages",
-		"verbose"
-	],
-	"default": "off",
-	"description": "Traces the communication between VSCode and the language server service."
-}
+"sourcepawn.trace.server": "off"
 ```
