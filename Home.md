@@ -19,4 +19,42 @@ _This method works, but it is not encouraged, as you will have to do it again on
 
 ## Setting up your project
 
-If you are working on a large project with multiple .sp files or in a workspace with several unrelated .sp files, you have to set the entry-point for the extension. This is the file that you use to compile your project. To do so, open your main .sp file, right click anywhere on the code and click on `SM Set current file as main`. This will make sure the extension works correctly with your project.
+There are 2 use case when working on a project:
+
+### Single file
+
+You are working on a project with a single .sp file. Your project architecture looks like this:
+
+```
+📦MyFolder
+ ┣ 📂plugins
+ ┃ ┣ 📜foo.smx
+ ┃ ┗ 📜bar.smx
+ ┣ 📂scripting
+ ┃ ┣ 📂include
+ ┃ ┃ ┗ 📜baz.inc
+ ┃ ┣ 📜foo.sp
+ ┃ ┗ 📜bar.sp
+```
+
+Notice that `foo.sp` and `bar.sp` are two **separate** plugins, that are compiled independently.
+In this case, you _do not_ need to set the main path, **although it is recommended**. You can safely click on `Do not show again`, when prompted for a main path.
+
+### Multiple file project
+
+You are working on a larger project with multiple related .sp file. Your project architecture looks like this:
+
+```
+📦MyFolder
+ ┣ 📂plugins
+ ┃ ┗ 📜foo.smx
+ ┣ 📂scripting
+ ┃ ┣ 📂include
+ ┃ ┃ ┣ 📜bar.sp
+ ┃ ┃ ┗ 📜baz.inc
+ ┃ ┗ 📜foo.sp
+```
+
+Notice that, here, `bar` is included inside of `foo`, they are part of the same plugin. In order to compile the plugin, you have to compile `foo.sp`. This is the entry point to your plugin.
+To set the main path, use the `Set main path` command as shown below:
+
