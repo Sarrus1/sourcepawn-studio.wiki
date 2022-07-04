@@ -8,7 +8,7 @@ _This method works, but it is not encouraged, as you will have to do it again on
 2. Type `SM Install Sourcemod`.
 3. Wait for the process to complete and you are ready to go.
 
-## The manualmethod
+## The manual method
 
 1. Download the latest stable release of SourceMod for the [AlliedModders' website](https://www.sourcemod.net/downloads.php?branch=stable).
 2. Unzip the folder somewhere on your computer.
