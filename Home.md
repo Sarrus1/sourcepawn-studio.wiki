@@ -19,6 +19,10 @@ _This method works, but it is not encouraged, as you will have to do it again on
 
 ## Setting up your project
 
+You might come across the following prompt:
+
+![No main path prompt screenshot](https://github.com/Sarrus1/sourcepawn-vscode/blob/master/images/mainpath-prompt.PNG)
+
 There are 2 use case when working on a project:
 
 ### Single file
@@ -58,3 +62,4 @@ You are working on a larger project with multiple related .sp file. Your project
 Notice that, here, `bar` is included inside of `foo`, they are part of the same plugin. In order to compile the plugin, you have to compile `foo.sp`. This is the entry point to your plugin.
 To set the main path, use the `Set main path` command as shown below:
 
+![Set main path screenshot](https://raw.githubusercontent.com/Sarrus1/sourcepawn-vscode/master/images/set-main-path.png)
